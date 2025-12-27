@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adam</title>
+</head>
+<body>
+
+       <style>
+
+  body {
+            background-image: url('logo.jpg.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;    
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    #btn {
+    font-weight: bold;
+    color: skyblue;
+    cursor:progress;
+    }
+   .btn:active {
+            font-size: 40px;
+    }
+    </style>
+ </head>
+<body>
+    </div>
+     
+      <button class="btn" onclick="playAudio('audio1')">MIV</button>
+      <button class="btn" onclick="playAudio('audio2')">MIV</button>
+</div>
+
+
+    <audio id="audio1" src="lkn.mp3.mp3"></audio> 
+    <audio id="audio2" src="cvfcvf.mp3.mp3"></audio>
+     <script>
+    function playAudio(id) {
+        const allAudios = document.querySelectorAll('audio');
+        allAudios.forEach(audio => {
+            audio.pause();
+            audio.currentTime = 0;
+        });
+
+        const selectedAudio = document.getElementById(id);
+        selectedAudio.play().catch(error => {
+            console.log("ou.mp3.mp3");
+        });
+    }
+</script>
+
+       <body>
+  <html>
